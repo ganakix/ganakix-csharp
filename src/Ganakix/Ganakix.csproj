@@ -15,7 +15,6 @@
     <Authors>Ganakix</Authors>
     <Company>Ganakix</Company>
     <Copyright>Copyright (c) 2026 Ganakix</Copyright>
-    <IsPackable>false</IsPackable>
   </PropertyGroup>
   <PropertyGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
     <DisableImplicitNETStandardLibraryReference>false</DisableImplicitNETStandardLibraryReference>
