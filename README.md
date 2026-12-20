@@ -34,6 +34,14 @@ routes take their path and query parameters as arguments. Every method takes
 `requestId` and a `CancellationToken`, and returns the reply as a
 `JsonElement`. Pass your own `HttpClient` for tests, proxies or timeouts.
 
+## Live smoke test
+
+One live `/birth-chart` call with a made-up chart, to check a key and a server. It needs `GANAKIX_API_KEY`; `GANAKIX_BASE_URL` is optional (the default is `https://api.ganakix.com/v1`). It prints the request id and exits 0 on success, 1 on an error reply, 2 without a key. It never prints the key.
+
+```sh
+GANAKIX_API_KEY=... dotnet run --project smoke/Ganakix.Smoke
+```
+
 ## Develop
 
 ```sh

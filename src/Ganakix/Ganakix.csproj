@@ -15,11 +15,18 @@
     <Authors>Ganakix</Authors>
     <Company>Ganakix</Company>
     <Copyright>Copyright (c) 2026 Ganakix</Copyright>
+    <PackageProjectUrl>https://ganakix.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/ganakix/ganakix-csharp</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <PropertyGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
     <DisableImplicitNETStandardLibraryReference>false</DisableImplicitNETStandardLibraryReference>
     <NETStandardImplicitPackageVersion>2.0.3</NETStandardImplicitPackageVersion>
   </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
     <PackageReference Include="System.Text.Json" Version="[10.0.16]" />
   </ItemGroup>
