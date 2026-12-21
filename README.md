@@ -8,7 +8,13 @@ Unity, older Xamarin), with System.Text.Json; see [PACKAGES.md](PACKAGES.md).
 
 ## Install
 
-From GitHub, until the package is on NuGet:
+From NuGet ([Ganakix](https://www.nuget.org/packages/Ganakix)):
+
+```sh
+dotnet add package Ganakix
+```
+
+Or from GitHub:
 
 ```sh
 git clone https://github.com/ganakix/ganakix-csharp
